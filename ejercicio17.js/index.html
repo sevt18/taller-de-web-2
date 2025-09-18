@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lista de Tareas Dinámica</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    #root { max-width: 600px; margin: 0 auto; }
+    ul { list-style: none; padding: 0; }
+    li {
+      padding: 10px 12px;
+      border: 1px solid #ddd;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+    li .titulo { flex: 1; }
+    li .estado { margin-left: 12px; font-size: 0.9em; color: #555; }
+    li.completada { background: #f0f8ff; text-decoration: line-through; color: #333; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
